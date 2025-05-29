@@ -1,7 +1,7 @@
 # SWAPPY - Test technique Backend
 
 Compte tenu du délai réduit et du fait que j'étais en formation cette semaine, je n'ai pas pu atteindre les objectifs que je m'étais fixés vis à vis de ce test, j'espère néanmoins qu'il saura vous démontrer mes capacités de travail et ma volonté.
-- BEN ATIA Saleh
+- xSaleh
 
 # Langages et outils utilisés :
 
